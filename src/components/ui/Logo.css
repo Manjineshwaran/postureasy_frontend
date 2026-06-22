@@ -1,0 +1,47 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo__img {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.logo--sm .logo__img {
+  height: 32px;
+  width: 32px;
+  border-radius: 8px;
+}
+
+.logo__text {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.logo--sm .logo__text {
+  font-size: 1rem;
+}
+
+.logo__postur {
+  color: var(--navy);
+}
+
+.logo__easy {
+  color: var(--teal);
+}
+
+/* Full logo image variant */
+.logo-full {
+  object-fit: contain;
+  height: 40px;
+}
+
+.logo-full--sm {
+  height: 32px;
+}

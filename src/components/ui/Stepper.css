@@ -1,0 +1,134 @@
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  position: relative;
+}
+
+.stepper__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.stepper__circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  background: white;
+  border: 2px solid var(--border);
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.stepper__item--done .stepper__circle,
+.stepper__item--active .stepper__circle {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: white;
+}
+
+.stepper__label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-align: center;
+  max-width: 80px;
+  line-height: 1.3;
+}
+
+.stepper__item--active .stepper__label,
+.stepper__item--done .stepper__label {
+  color: var(--navy);
+}
+
+.stepper__line {
+  position: absolute;
+  top: 16px;
+  left: calc(50% + 20px);
+  width: calc(100% - 40px);
+  height: 2px;
+  background: var(--border);
+  z-index: -1;
+}
+
+.stepper__item--done .stepper__line {
+  background: var(--teal);
+}
+
+.stepper__item:last-child .stepper__line {
+  display: none;
+}
+
+/* Plan stepper (horizontal compact) */
+.plan-stepper {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 4px 0;
+}
+
+.plan-stepper__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.plan-stepper__dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.625rem;
+  font-weight: 700;
+  background: white;
+  border: 1.5px solid var(--border);
+  color: var(--text-muted);
+}
+
+.plan-stepper__item.done .plan-stepper__dot {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: white;
+}
+
+.plan-stepper__item.active .plan-stepper__dot {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: white;
+}
+
+.plan-stepper__text {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.plan-stepper__item.active .plan-stepper__text {
+  color: var(--navy);
+}
+
+.plan-stepper__item:not(:last-child)::after {
+  content: '';
+  width: 16px;
+  height: 1.5px;
+  background: var(--border);
+  margin: 0 4px;
+}
+
+.plan-stepper__item.done:not(:last-child)::after {
+  background: var(--teal);
+}

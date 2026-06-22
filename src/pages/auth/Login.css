@@ -1,0 +1,176 @@
+.login-form__title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin: 0 0 6px;
+}
+
+.login-form__subtitle {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0 0 28px;
+}
+
+.login-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-form__password-wrap {
+  position: relative;
+}
+
+.login-form__eye {
+  position: absolute;
+  right: 14px;
+  bottom: 13px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+}
+
+.login-form__forgot {
+  text-align: right;
+  margin-top: -8px;
+}
+
+.login-form__forgot a {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-form__divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.login-form__divider::before,
+.login-form__divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.login-form__social {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-form__social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  background: white;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.login-form__social-btn:hover {
+  border-color: var(--teal);
+  background: var(--teal-light);
+}
+
+.login-form__guest {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px 18px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--teal-light);
+  cursor: pointer;
+  text-align: left;
+  color: var(--teal);
+  transition: all 0.2s;
+}
+
+.login-form__guest:hover {
+  background: #d4f0ef;
+}
+
+.login-form__guest strong {
+  display: block;
+  font-size: 0.9375rem;
+}
+
+.login-form__guest span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.login-form__guest > svg:last-child {
+  margin-left: auto;
+}
+
+.login-form__secure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.login-trust {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  max-width: 340px;
+}
+
+.login-trust__avatars {
+  display: flex;
+}
+
+.login-trust__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-left: -8px;
+}
+
+.login-trust__avatar:first-child {
+  margin-left: 0;
+}
+
+.login-trust__text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.login-trust__rating {
+  font-size: 0.75rem;
+  margin: 2px 0 0;
+  color: var(--navy);
+}
+
+.login-trust__rating strong {
+  color: var(--teal);
+}
